@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}Home Page - Online Store{% endblock %}
+{% block content %}
+<h1>Registrar Vuelo</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        
+        <label for="id_name">Nombre:</label>
+        {{ form.name }} <br><br>
+
+        <label for="id_tipo">Tipo:</label>
+        {{ form.type }} <br><br>
+
+        <label for="id_precio">Precio:</label>
+        {{ form.price }} <br><br>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+    <br>
+{% endblock %}
